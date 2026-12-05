@@ -161,6 +161,11 @@ class JournalPulseThemePlugin extends ThemePlugin
             ],
             'default' => true,
         ]);
+        $this->addOption('showHeroCover', 'FieldOptions', [
+            'label' => __('plugins.themes.journalPulse.option.heroCover.label'),
+            'options' => [['value' => true, 'label' => __('plugins.themes.journalPulse.option.heroCover.option')]],
+            'default' => true,
+        ]);
         $this->addOption('heroLayout', 'FieldOptions', [
             'type' => 'radio',
             'label' => __('plugins.themes.journalPulse.option.heroLayout.label'),

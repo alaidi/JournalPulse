@@ -21,7 +21,9 @@
 	{assign var="jmCover" value=null}
 	{if $issue}
 		{assign var="jmStats" value=$activeTheme->getIssueStats($publishedSubmissions)}
-		{assign var="jmCover" value=$issue->getLocalizedCoverImageUrl()}
+		{if $activeTheme->getOption('showHeroCover')}
+			{assign var="jmCover" value=$issue->getLocalizedCoverImageUrl()}
+		{/if}
 	{/if}
 	{assign var="jmIssn" value=$currentJournal->getData('onlineIssn')|default:$currentJournal->getData('printIssn')}
 	{assign var="jmTagline" value=$activeTheme->getLocalizedText('heroTagline')}

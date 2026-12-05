@@ -30,6 +30,12 @@ msgstr "Usage numbers"
 msgid "plugins.themes.journalPulse.option.heroStats.option"
 msgstr "Show article, view and PDF counters of the current issue on the home page."
 
+msgid "plugins.themes.journalPulse.option.heroCover.label"
+msgstr "Issue cover"
+
+msgid "plugins.themes.journalPulse.option.heroCover.option"
+msgstr "Show the cover of the current issue on the home page."
+
 msgid "plugins.themes.journalPulse.option.heroLayout.label"
 msgstr "Home page cover position"
 
