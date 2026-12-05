@@ -357,6 +357,12 @@ msgstr "شريط الإعلانات"
 msgid "plugins.themes.journalPulse.option.announcement.option"
 msgstr "إظهار آخر إعلان شريطاً داكناً في الصفحة الرئيسية."
 
+msgid "plugins.themes.journalPulse.option.articleCovers.label"
+msgstr "صور المقالات"
+
+msgid "plugins.themes.journalPulse.option.articleCovers.option"
+msgstr "عرض صورة غلاف كل مقالة في قائمة العدد الحالي في الصفحة الرئيسية."
+
 msgid "plugins.themes.journalPulse.option.textSize.label"
 msgstr "حجم النص"
 

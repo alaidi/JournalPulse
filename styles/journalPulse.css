@@ -2439,6 +2439,23 @@ button:focus-visible {
 	min-width: 0;
 }
 
+/* Article cover picture, shown when the article has one */
+.jm_article_cover {
+	flex: 0 0 160px;
+}
+
+.jm_article_cover img {
+	display: block;
+	width: 100%;
+	aspect-ratio: 4 / 3;
+	object-fit: contain; /* figures and charts: show them whole, never cropped */
+	padding: 4px;
+	box-sizing: border-box;
+	border: 1px solid var(--jm-line);
+	border-radius: 8px;
+	background: var(--jm-bg);
+}
+
 .jm_articles .jm_article_title {
 	margin: 0 0 10px;
 	font-size: clamp(1.286rem, 1.8vw, 1.571rem);
@@ -3612,6 +3629,10 @@ input[type="submit"] {
 
 	.jm_article_num {
 		flex-basis: 28px;
+	}
+
+	.jm_article_cover {
+		flex-basis: 96px;
 	}
 
 	.jm_topbar_issn {

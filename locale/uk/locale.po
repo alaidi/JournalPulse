@@ -357,6 +357,12 @@ msgstr "Смуга оголошення"
 msgid "plugins.themes.journalPulse.option.announcement.option"
 msgstr "Показувати на головній останнє оголошення темною смугою."
 
+msgid "plugins.themes.journalPulse.option.articleCovers.label"
+msgstr "Зображення статей"
+
+msgid "plugins.themes.journalPulse.option.articleCovers.option"
+msgstr "Показувати обкладинку кожної статті у списку поточного випуску на головній сторінці."
+
 msgid "plugins.themes.journalPulse.option.textSize.label"
 msgstr "Розмір тексту"
 

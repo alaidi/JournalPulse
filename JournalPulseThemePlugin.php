@@ -261,6 +261,11 @@ class JournalPulseThemePlugin extends ThemePlugin
             'options' => [['value' => true, 'label' => __('plugins.themes.journalPulse.option.issueArticles.option')]],
             'default' => true,
         ]);
+        $this->addOption('showArticleCovers', 'FieldOptions', [
+            'label' => __('plugins.themes.journalPulse.option.articleCovers.label'),
+            'options' => [['value' => true, 'label' => __('plugins.themes.journalPulse.option.articleCovers.option')]],
+            'default' => true,
+        ]);
         $this->addOption('showTextSize', 'FieldOptions', [
             'label' => __('plugins.themes.journalPulse.option.textSize.label'),
             'options' => [['value' => true, 'label' => __('plugins.themes.journalPulse.option.textSize.option')]],

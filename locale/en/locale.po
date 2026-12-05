@@ -357,6 +357,12 @@ msgstr "Announcement band"
 msgid "plugins.themes.journalPulse.option.announcement.option"
 msgstr "Show the latest announcement as a dark band on the home page."
 
+msgid "plugins.themes.journalPulse.option.articleCovers.label"
+msgstr "Article pictures"
+
+msgid "plugins.themes.journalPulse.option.articleCovers.option"
+msgstr "Show each article's cover picture in the current issue list on the home page."
+
 msgid "plugins.themes.journalPulse.option.textSize.label"
 msgstr "Text size"
 

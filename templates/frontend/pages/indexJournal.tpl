@@ -318,6 +318,12 @@
 						<li class="jm_article">
 							<article class="jm_article_row">
 								<span class="jm_article_num" aria-hidden="true">{if $jmN < 10}0{/if}{$jmN}</span>
+								{assign var="jmArticleCover" value=$publication->getLocalizedData('coverImage')}
+								{if $jmArticleCover && $activeTheme->getOption('showArticleCovers')}
+									<a class="jm_article_cover" href="{url page="article" op="view" path=$articlePath}" tabindex="-1" aria-hidden="true">
+										<img src="{$publication->getLocalizedCoverImageUrl($article->getData('contextId'))|escape}" alt="" loading="lazy">
+									</a>
+								{/if}
 								<div class="jm_article_main">
 									<h3 class="jm_article_title">
 										<a href="{url page="article" op="view" path=$articlePath}">{$publication->getLocalizedTitle(null, 'html')|strip_unsafe_html}</a>
